@@ -1,3 +1,2 @@
 De nombreux éléments de recherche sont à noter pour le site de vente en ligne de pièces détachées pour camion et bus, www.44tonnes.com. Sur ce site vous trouvez de la vente d'équipements pour camion et poids lourds. Toutes les plus grandes marques de camion sont présentes Renault Trucks, Man, Iveco, Scania, Daf, Volvo et Mercedes Benz.
 Le but de ce wiki est de voir statistiquement l'évolution du site internet et sa possibilité à devenir un des acteurs les plus importants du secteur poids lourds dans la vente de pièces détachées. 
-[44tonnes](http://www.44tonnes.com)
